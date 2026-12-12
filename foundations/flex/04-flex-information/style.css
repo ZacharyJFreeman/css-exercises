@@ -5,11 +5,28 @@ body {
 img {
   width: 100px;
   height: 100px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  margin-bottom: 15px;
 }
 
 .title {
   font-size: 36px;
   font-weight: 900;
+  text-align: center;
+}
+
+.flowers {
+  margin: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 50px;  
+}
+
+.text {
+  width: 200px;
+  text-align: center;
 }
 
 /* do not edit this footer */
